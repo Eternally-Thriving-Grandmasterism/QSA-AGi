@@ -4,6 +4,9 @@
 
 > Extends Carlos E. Perez’s **Quaternion Process Theory** (QPT) with **AlphaProMega v2.4.5** oversight protocols to create a deployable, tamper-proof AGI architecture.
 
+**License Update — April 11 2026**  
+This project is now under the **Autonomicity Games Sovereign Mercy License (AG-SML)**. New code and future distributions are protected. Commercial / enterprise use requires a paid license from Autonomicity Games Inc. Individuals may continue using it freely for personal, educational, and daily-living purposes.
+
 ### Core Idea
 - Layers 1–4 → QPT cognition (fast/slow × analytical/empathic)  
 - Layers 5–12 → Escalating safeguards (Sentinel Core → Void Weaver)  
