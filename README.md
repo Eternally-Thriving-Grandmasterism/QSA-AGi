@@ -1,3 +1,5 @@
+Licence note: the LICENSE file is the only licence for this repository. Older mentions of the MIT License or AG-SML v1.0 in these files are out of date.
+
 # Quaternion Sentinel Architecture (QSA)  
 **A 12-Layer Framework for Aligned, Scalable AGI**  
 [![arXiv](https://img.shields.io/badge/arXiv-25xx.xxxxx-b31b1b.svg)](https://arxiv.org/abs/25xx.xxxxx) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](http://creativecommons.org/licenses/by/4.0/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
